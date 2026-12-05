@@ -1,0 +1,54 @@
+<!DOCTYPE HTML>
+<html lang = "en">
+	<head>
+		<title>HTML TABLE</title>
+	</head> 
+	<body>
+		<h2>HTML TABLE</h2>
+		<!--table border = "1">   <!-- 1 is the value of the attribute(border) -->
+		<table border="1" style ="border-collapse:collapse;">
+			<caption>User lists</caption> 
+                       <thead>     <!--for better structure only -->
+		       
+			<tr>
+                           <th colspan = "2">Full Name</th>
+		          <th rowspan = "2">Email</th>
+		          <th rowspan = "2">Phone</th>
+			</tr>
+			
+                    <tr>
+		          <th>First Name</th>   <!--table head -->
+		          <th>Last Name</th>
+                   
+
+                       </tr>               <!--table row -->
+		       </thead>
+		       <tbody>     <!--for better structure only -->
+		       <tr>
+                           <td>John </td>      <!--table data-->
+                           <td>Doe </td>  
+                           <td>johndoe123@gmail.com</td>
+                           <td>9840384922</td>
+		       </tr>
+		       <tr>
+                           <td>Alice </td>
+                           <td>Holland </td>  
+                           <td>alice123@gmail.com</td>
+                           <td>9840388922</td>
+		       </tr>
+		       <tr>
+                           <td>Zendaya </td>
+                           <td>Coleman </td>  
+                           <td>zendaya123@gmail.com</td>
+                           <td>9840377922</td>
+		       </tr>
+		       </tbody>
+		
+			<tfoot>
+		<tr>
+		<td colspan = "4">   list of students</td>
+		</tr>
+		</tfoot>
+		</table>
+	</body>
+<html>

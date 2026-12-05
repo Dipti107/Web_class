@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html form</title>
+</head>
+<body>
+    <h2>Student Registration form</h2>
+    <form>
+        <label for= "fullname">Full Name</label>
+        <input type ="text" placeholder="Enter your name" 
+        name ="fullname"  
+        
+        id ="fullname 
+        value="Alice smulders" 
+        minlength = "3"
+        maxlength="15"
+         required
+          autofocus
+                
+          />   <br /><br />
+        <!-- value: sets default value ,:
+          name = the label the input's data travels under when the form is submitted. 
+          minlength : length of letters space counts too
+          readonly:  it wont let u write or edit (doesn't change any style)
+          disabled: changes the style AND wont let u write or edit 
+          required: asks user to input something if the field is empty
+        id and label for should be the same .. when u put id if u click fullname the input field wil automatucally  open
+        autofocus : selects this field when the page reloadsautofocus : slects this field when the page reloads
+        -->
+       
+        <!-- ctrl+/ -->
+        
+        <label for = "gender">Gender</label>
+        <!-- <input type="radio" name="gender" id="gender" >Male  , yesari rakhda "male" ma click vayo vane opt click hunnna-->
+         
+         <input type="radio" name="gender" id="male" checked >
+         <!-- checked : default checkedd in a radio value -->
+         <label for = "male">Male</label>
+        
+        <input type="radio" name="gender" id="female" >
+         <label for = "female">Female</label>
+        
+        <input type="radio" name="gender" id="Others" >
+        <label for = "others">others</label>
+        <!-- name xutta xuttai vayo vanesa chai opt select garna milxa , eutai group hunna -->
+        <br /> <br />
+
+        <label for = "age">Age</label>
+        <input type = "number"  placeholder ="Enter your age" name = "age" id ="age" 
+        min = "10" max = "100" >
+        <!-- step = 5 will increase the number by 5-->
+        <br /> <br />
+
+
+        <label for "email">Email</label>
+        <input type="email" name="email" id="email" placeholder="Enter your Email" />
+        <!-- input:email diyo vane automatically sabai auxa-->
+        <br /> <br />
+         <label for = "password" >Password</label>
+         <input type = "password" name = "password" id = "password" placeholder="Enter your password">
+         
+         <br /> <br />
+          <label for = "hobbies"> Hobbies</label>
+          <input type = "checkbox" name = "hobbies" id = "singing" />
+          <label for ="singing"> Singing</label>
+          <input type = "checkbox" name = "hobbies" id = "dancing" />
+          <label for ="dancing"> dancing</label>
+          <input type = "checkbox" name = "hobbies" id = "reading books" checked />
+          <label for ="reading books">reading books</label>   
+          <input type = "checkbox" name = "hobbies" id = "cooking" />
+          <label for ="cooking">Cooking</label> 
+          <input type = "checkbox" name = "hobbies" id = "riding" />
+          <label for ="riding">riding</label>      
+        <br /> <br />
+        <label for ="country">Countries</label>
+        <select name="country" id = "country">  
+            <!-- select is not a input type , its a own tag -->
+             <!-- <select name="country" id = "country" multiple> : allows u to slect multiple countries   -->
+            <option value="">Select a country</option>
+           
+            <!-- selected: selects a value  -->
+             <optgroup label ="Asia">
+            <option value = "np" selected>Nepal</option>
+            <option value = "in">India</option>
+            </optgroup>
+            <optgroup label ="Europe">
+            <option value = "gr">Germany</option>
+            <option value = "sp">Spain</option>
+            </optgroup>
+        </select>
+
+        <label for=" file" > File</label>
+        <input type = "file" name = "file" id = "file">
+        <br />
+        <label for="remark" > Remark</label>
+        <textarea name = "remark" id = "remark" rows = "5" columns ="20">I am a default value </textarea>
+        <br />
+
+        <!-- submit button-->
+         <br /> <br />
+         <input type="submit" value="Register">
+         <input type="reset" value="Clear">
+         <!-- value="clear" , will clear set values but not default values-->
+    </form> 
+</body>
+</html>
