@@ -1,0 +1,21 @@
+button{
+    background-color:#f00;
+    color: #fff; 
+    /* #rgb */
+    padding: 10px;
+    outline:0;
+    border :1px solid #f00;
+    border-radius: 5px;
+}
+button:hover{
+    background-color: #fff;
+    color :#f00;
+}
+.primary{
+        background-color:#00f;
+    color: #fff; 
+    padding: 10px;
+    outline:0;
+    border :1px solid 00f;
+    border-radius: 5px;
+}
