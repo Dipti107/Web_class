@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text and Font properties</title>
+
+    <style>
+        .font{
+            font-size: 50px;
+            font-weight: 900;
+            font-style: oblique;
+            font-family:'Times New Roman', Times, serif; 
+            /*             priority this   or this or this */
+            font-variant: small-caps;
+        }
+        .text{
+            color:#f00;
+            /* text-decoration: underline; */
+            /* text-decoration: overline; */
+            /* text-decoration: line-through; */
+            /* text-transform: lowercase; */
+            /* text-transform: uppercase; */
+            text-transform: capitalize;
+
+            text-indent: 50px;
+            /* letter-spacing: 5px;  space between letters   */
+            /* line-height: 50px;   */
+            /* vertical spacing */
+
+            text-align: justify; 
+            /* word-spacing: 20px;    space between words */
+
+            width:100px; 
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+    <div class ="font">Lorem ipsum, dolor sit .</div>
+    <div  title =" Lorem ipsum dolor sit amet consectetur adipisicing elit.
+         A assumenda unde alias doloribus dignissimos porro fugit nihil obcaecati
+          aperiam error cum deserunt architecto perferendis"
+    class = "text text-overflow">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+         A assumenda unde alias doloribus dignissimos porro fugit nihil obcaecati
+          aperiam error cum deserunt architecto perferendis deleniti ut similique laborum aspernatur veniam qui quae, voluptas suscipit. Mollitia, quam corporis? Quod molestias sit, nulla praesentium porro sed alias facere distinctio perspiciatis, illo quibusdam.
+    </div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Border</title>
+
+    <style> 
+    /*(*) - universal selector*/
+    /* marginlai remove garne */
+    *{
+        margin:0;
+        padding:0;
+    }
+        .box{
+            /* border-width: 2px;
+            border-style: solid;
+            border-color: #f00; */
+            /* faster way: */
+            height: 100px;
+            width: 100px;
+            border-top:2px solid #f00;
+            border-bottom: 2px dotted plum;
+            border-left:2px dashed palevioletred;
+            border-right:2px double goldenrod;
+            /* if u want to give border only at top border-top and if only border top and button u cna do
+            border-top and border-bottom and similarly right left too   u can also give none*/
+
+            /* border-radius: 5px; this for all sides  */
+
+            border-top-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+
+            text-align:center;
+            /* horizontally center */
+            line-height: 100px;     
+            /* if u give same line height as height then u get vertically centered  text */
+
+        }
+    </style>
+</head>
+<body>
+    <div class="box">Its a box</div>
+</body>
+</html>
