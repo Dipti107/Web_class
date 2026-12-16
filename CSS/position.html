@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+    <style>
+        *{
+            margin:0;
+        }
+
+        .static{
+            background-color: #f00;
+            height :50px;
+            position:static;
+            /* position is defautly static */
+        }
+        .relative{
+            position:relative;
+            top:200px;
+            /* yesle top 0 chai tesko mathiko elemnt ko end bata matra start hunxa */
+            left:100px;
+            height:100px;
+            width:200px;
+            background-color: aqua;
+            
+        }
+        .absolute{
+            position: absolute;
+            /* top:0; */
+            /* garda chai viewport batai garxa   */
+            bottom:0;
+            height:50px;
+            width:100px;
+            background-color: rgb(0,255,47);
+        }
+        .fixed{
+            position: fixed;
+            bottom:0;
+            right:0;
+            background-color: blueviolet;
+            padding:20px;
+            /* scroll garda ni fixed hunxa */
+        }
+        .sticky{
+            padding:20px;
+            position: sticky;
+            background-color: cadetblue;
+            top:10px;
+        }
+    </style>
+</head>
+<body>
+    <div class ="static">I'M STATIC ELEMENT</div>
+   <!-- class ko nam j diye pani vayo -->
+    <!-- <div class ="relative">I'M RELATIVE ELEMENT</div> -->
+    <!-- relative vanda mathi chai static xa so tesko top vaneko static wala ko end ma hunxa -->
+    <div class ="relative">
+        I'M RELATIVE ELEMENT
+    <div class ="absolute">I'M ABSOLUTE CLASS</div>
+    <!-- absolute bitra matrai to bottom janxa for positive value -->
+    </div>
+
+    <div class ="fixed">
+        I'M FIXED
+    </div>
+
+    <div class ="sticky" >
+        <a href ="">Home</a>
+        <a href ="">About</a>
+        <a href ="">Services</a>
+
+    
+    </div>
+    <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Doloremque inventore mollitia cum corporis quidem voluptatibus? Ratione dolores maxime, distinctio, accusamus autem exercitationem deserunt in officiis odit aut temporibus cupiditate excepturi amet consequatur id cumque, aliquam provident consectetur molestias corporis nesciunt! Suscipit libero consequatur exercitationem alias consectetur fugiat totam fuga nihil!
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Saepe sit distinctio voluptatum voluptatem in quam nulla voluptate quisquam minima, dolores natus a obcaecati ipsum omnis facilis quidem doloremque consequatur ipsam illo quo? Reprehenderit laborum soluta obcaecati eveniet sint vero laudantium quam vitae nesciunt, hic repudiandae, praesentium, molestiae odio incidunt maiores?
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque rerum labore tempora eius amet assumenda odit, voluptas fuga ullam quo facilis soluta qui molestias vel illo minima. A neque, perspiciatis eaque id voluptate reiciendis, maxime mollitia quibusdam ab deleniti omnis, libero at error assumenda aperiam blanditiis vel. Dolorem, porro atque, doloremque suscipit, accusamus repellendus necessitatibus quas sint dicta sunt numquam vero tempora maxime odio aut laborum minus saepe ut. Debitis tempore, eius nemo a recusandae et accusantium ipsa asperiores vitae quos beatae quas iste error ratione obcaecati sunt architecto at explicabo! Voluptatum architecto tempora alias. Fugiat at alias consequatur quaerat.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum eos qui laboriosam temporibus 
+        aliquam voluptatem modi provident totam sequi fuga autem ducimus perferendis aliquid necessitatibus recusandae,
+         atque accusamus cumque nam iusto excepturi quos laudantium inventore harum ipsa? Velit numquam amet pariatur et consequuntur alias quis rerum, animi minus esse praesentium nemo facilis iure sit a repudiandae, tempore voluptatem optio. Quo sit sequi, eligendi alias, illo placeat ipsa unde eveniet soluta vero incidunt autem reprehenderit reiciendis culpa totam distinctio deserunt dolor quas impedit aliquam ducimus maxime! Quo quis molestias, consectetur aut cum magnam iste in! Eius fugit in, quod aut delectus, ratione saepe inventore ipsum quo accusantium exercitationem labore enim voluptatum rem similique dolor. Ipsam voluptates aut nisi aliquid fugit aspernatur voluptas voluptatum repellendus. Qui nemo explicabo dolor modi temporibus quisquam, repellendus eos dolorem harum veritatis itaque alias maxime ipsum odit quis rem quae totam et earum. Necessitatibus asperiores iusto nesciunt velit, provident totam amet placeat praesentium natus tenetur, sit itaque earum. Delectus adipisci nulla laudantium deserunt, sapiente nihil alias architecto fugiat similique sequi tempore hic, nisi, asperiores expedita praesentium. Odio doloremque, nesciunt veritatis magnam esse ullam repudiandae mollitia ipsum rerum. Voluptatum adipisci tempora eveniet similique modi laboriosam molestias fugiat pariatur.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem impedit temporibus minus deserunt dignissimos officiis. Sint sit eveniet vitae unde deleniti repellat voluptatem beatae eligendi? Accusantium minus, dolore officiis rerum velit voluptatem? Nemo aperiam ex omnis maxime repudiandae accusamus adipisci provident sapiente delectus quod! Sequi porro excepturi numquam dolorum perspiciatis iusto ducimus tempore ratione laudantium non repudiandae, magnam neque quisquam ad autem voluptate dolor distinctio molestiae. Reprehenderit inventore veritatis soluta perspiciatis, id, fugit sed, cum corrupti blanditiis ducimus fuga aut quam adipisci repellat nostrum ad? Aliquid dolor esse sed cupiditate commodi ea temporibus vero corrupti, voluptate, vitae facere nobis. Facilis, consectetur ipsa! Magni ducimus ullam ipsam, iusto nihil reiciendis culpa laudantium dolore quam neque qui atque officiis sit aspernatur. In, est illo. Cupiditate, iusto velit, tenetur sequi sed, quos quisquam in aliquid officia veritatis magnam minima quas. Delectus dignissimos voluptate id incidunt iusto magnam sunt! Similique officiis accusamus ipsa enim labore, sint odio ab, vel consequuntur voluptate aspernatur cupiditate tempore temporibus est minima consectetur distinctio animi, nulla rerum modi ipsam iure accusantium? Facilis rem quaerat assumenda nostrum quae aliquam dignissimos! Quidem, nam. Exercitationem quae laboriosam doloremque perspiciatis, consequatur nulla odio veritatis impedit amet sapiente enim facilis est non tenetur natus eum esse laborum at, suscipit maxime saepe dolorem nisi? Aliquam quam aut vel quibusdam suscipit, officiis delectus repellendus totam tempore expedita asperiores. Aut beatae in iste numquam tenetur, eveniet earum facere, enim doloremque suscipit laudantium? Eos, aut. Dolores reprehenderit obcaecati tempora asperiores magnam id officia. Quasi ipsum repellendus consequatur alias sed laudantium tempore ducimus veritatis, ab asperiores quidem nulla minus quas eaque aut accusantium vitae quaerat earum fugiat doloribus hic. Cupiditate obcaecati ipsum excepturi explicabo architecto laborum voluptatum eaque, ullam animi voluptatibus, laboriosam recusandae voluptates cumque? Reiciendis, iure! Alias quos pariatur optio, mollitia eaque necessitatibus incidunt totam vero voluptatem ducimus natus vel aliquid iusto, saepe at ut soluta dolorem minima itaque animi. Voluptas est eius, beatae sapiente impedit recusandae suscipit quaerat aliquam laudantium dolor velit facere, ipsa repellat consequatur tempore officia ducimus praesentium asperiores cum aspernatur? Accusamus optio odit rerum adipisci iste unde in non culpa? Illo repudiandae amet vero quisquam placeat cupiditate? Magni eaque sed nemo quasi beatae labore atque illum rem ipsa quibusdam reiciendis fugiat commodi soluta velit unde explicabo ipsum hic, praesentium maiores corporis. Dolor architecto iste sapiente eaque cupiditate maxime, voluptas autem ipsam nobis molestias nam, saepe consectetur dolorem odio nostrum accusantium, temporibus ad quibusdam harum cum sit at eligendi quod. Repudiandae ratione nesciunt aliquid aliquam rem tenetur laborum nostrum dolorum quibusdam nisi, ad, architecto modi. Consequuntur voluptas ut, assumenda autem ipsum ullam repudiandae quos laudantium ipsam, iure eius deserunt culpa officiis aliquam labore odit modi illo sunt quis. Quod corporis vitae qui earum quaerat cupiditate alias. Iure velit aut numquam sequi maxime vero natus odit doloribus. Doloribus aperiam optio nisi et voluptatem atque consequatur culpa voluptate vel ullam ut dolorum iusto officia modi architecto incidunt sed aliquam eius quam animi eos ipsum molestiae, similique mollitia. Nobis odit, quidem reprehenderit optio fugiat labore exercitationem in culpa!
+        </p>
+</body>
+</html>
