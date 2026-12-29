@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+    <style>
+        *{
+            margin:0;
+        }
+        table{
+            /* border:1px solid blueviolet  */
+            border-collapse:collapse;
+            width:100%;
+        }
+        th,
+        td{
+            border:1px solid black;
+        }
+        tr{
+            background-color: aqua;
+        }
+        /* tr:nth-child(5){
+            background-color: hotpink;
+        } */
+         tr:nth-child(odd){
+            background-color: honeydew;
+         }
+         tr:nth-child(even){
+            background-color: hotpink;
+         }
+         
+    </style>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>Name </th>
+                <th>email</th>
+                <th>contact no</th>
+            </tr>
+            <tr>
+                <td>John Doe</td>
+                <td>johndoe@gmail.com</td>
+                <td>9823456781</td>
+            </tr>
+            <tr>
+                <td>Alice</td>
+                <td>alice@gmail.com</td>
+                <td>9823666781</td>
+            </tr>
+            <tr>
+                <td>tony stank</td>
+                <td>stark@gmail.com</td>
+                <td>9823459981</td>
+            </tr>
+            <tr>
+                <td>peter parker</td>
+                <td>parker@gmail.com</td>
+                <td>9823456700</td>
+            </tr>
+            <tr>
+                <td>May parker</td>
+                <td>auntmay@gmail.com</td>
+                <td>9883456781</td>
+            </tr>
+        </thead>
+    </table>
+</body>
+</html>
