@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stucture of JS Program</title>
+</head>
+<body>
+    <h2>Simple Interest Calculator</h2>
+    <button onclick ="calculate()">Calculate</button>
+    <p id="result"></p>
+
+    <script>
+        //1.variable declarations
+        const rate =10;
+        //2.Function Definition
+        function calculate(){
+            let principal =5000;
+            let time= 2;
+            let interest=(principal * time * rate)/100;
+
+            //3.Output
+            document.getElementById("result").innerHTML ="Interest =Rs" + interest;
+            console.log("Interest calculated:",interest);
+
+        }
+    </script>
+</body>
+</html>
